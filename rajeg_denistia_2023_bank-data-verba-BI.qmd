@@ -46,9 +46,11 @@ bibliography: references.bib
 
 Berikut adalah cara mengutip *VerbInd* ketika dirujuk dalam penelitian dan/atau pengajaran bahasa Indonesia:
 
-> Rajeg, G. P. W., & Denistia, K. (2023). *VerbInd*: Pangkalan data verba bahasa Indonesia berbasis korpus (Version 1.0.0) \[Dataset\]. https://gederajeg.github.io/database-verba-bahasa-indonesia/
+> Rajeg, G. P. W., & Denistia, K. (2023). *VerbInd*: Pangkalan data verba bahasa Indonesia berbasis korpus (Version 1.0.0) \[Dataset\]. [https://gederajeg.github.io/database-verba-bahasa-indonesia/](https://gederajeg.github.io/database-verba-bahasa-indonesia/)
 
-*VerbInd* dibangun dari pangkalan data leksikal verba bahasa Indonesia berbasis korpus [@rajeg2023]. Pangkalan data tersebut melandasi bab buku ([PDF](https://ora.ox.ac.uk/objects/uuid:ad496412-7b2d-4b88-b9c1-8b20db52dbac)) berjudul [*Afiksasi Verba dalam Bahasa Indonesia*](https://doi.org/10.6084/m9.figshare.22336729) [@rajeg2023a], yang akan terbit dalam bunga rampai sebagai bagian dari proyek penulisan buku Tatabahasa Bahasa Indonesia Kontemporer (TBIK) berbasis korpus ([flyer seminar hasil](https://www.facebook.com/photo?fbid=581508360693816&set=a.227078366136819) dan [rekaman seminar hasil](https://www.youtube.com/live/fD70Nhs6vug?feature=share)).
+> Rajeg, G. P. W. (2026). Luaran Penelitian Non-Tradisional dalam Linguistik di Era Digital: Studi Kasus *VerbInd* Pangkalan Data Verba Bahasa Indonesia Berbasis Korpus. Humanis, 30(1), 62–80. [https://doi.org/10.24843/JH.2026.v30.i01.p05](https://doi.org/10.24843/JH.2026.v30.i01.p05)
+
+*VerbInd* dibangun dari pangkalan data leksikal verba bahasa Indonesia berbasis korpus [@rajeg2023; @rajeg2026]. Pangkalan data tersebut melandasi bab buku berjudul [*Afiksasi Verba dalam Bahasa Indonesia*](https://doi.org/10.6084/m9.figshare.22336729) [@rajeg2023a], yang telah terbit dalam bunga rampai sebagai bagian dari proyek penulisan buku Tatabahasa Bahasa Indonesia Kontemporer (TBIK) berbasis korpus ([flyer seminar hasil](https://www.facebook.com/photo?fbid=581508360693816&set=a.227078366136819), [rekaman seminar hasil](https://www.youtube.com/live/fD70Nhs6vug?feature=share), dan [preprint PDF](https://ora.ox.ac.uk/objects/uuid:ad496412-7b2d-4b88-b9c1-8b20db52dbac)).
 
 # Tabel data
 
@@ -269,7 +271,7 @@ tb <- select(verba_unique_form2,
              form, 
              orth_var = form2, 
              morph, pref, root, root_POS, suff, freq)
-tb_main <- select(ungroup(tb), form, root, freq)
+tb_main <- select(ungroup(tb), form, pref, root, suff, root_POS, freq)
 reactable(tb_main, 
           columns = list(
             form = colDef(filterable = TRUE,
@@ -282,6 +284,16 @@ reactable(tb_main,
               })
               }")
               ),
+            pref = colDef(
+              filterable = TRUE,
+              align = "center",
+              filterInput = dataListFilter("tbl-input"),
+              # Exact match filter method
+              filterMethod = JS("(rows, columnId, filterValue) => {
+              return rows.filter(row => row.values[columnId] === filterValue)
+              }")
+              # filterInput = selectFilter("tbl-input")
+              ),
             root = colDef(
               filterable = TRUE, 
               align = "center",
@@ -292,7 +304,29 @@ reactable(tb_main,
               return pattern.test(row.values[columnId])
               })
               }")
+              ),
+            suff = colDef(
+              filterable = TRUE,
+              sticky = "left",
+              align = "center",
+              filterInput = dataListFilter("tbl-input"),
+              # Exact match filter method
+              filterMethod = JS("(rows, columnId, filterValue) => {
+              return rows.filter(row => row.values[columnId] === filterValue)
+              }")
+              # filterInput = selectFilter("tbl-input")
+              ),
+            root_POS = colDef(
+              filterable = TRUE,
+              align = "center",
+              filterInput = dataListFilter("tbl-input"),
+              # Exact match filter method
+              filterMethod = JS("(rows, columnId, filterValue) => {
+              return rows.filter(row => row.values[columnId] === filterValue)
+              }")
+              # filterInput = selectFilter("tbl-input")
               )
+            
           ),
           style = list(fontFamily = "Work Sans, sans-serif", 
                        fontSize = "0.85rem"),
@@ -300,7 +334,7 @@ reactable(tb_main,
             if (index %in% nested_info_id) {
               orth_var_data <- tb[index, ] %>% 
                 ungroup() %>% 
-                select(-form, -freq, -root)
+                select(-form, -freq, -root, -pref, -suff, -root_POS)
               htmltools::div(style = "padding: 1rem", reactable(orth_var_data, outlined = TRUE, resizable = TRUE, fullWidth = TRUE))
               # htmltools::tags$button(type = "button", reactable(orth_var_data, outlined = TRUE, resizable = TRUE, fullWidth = TRUE))
               
