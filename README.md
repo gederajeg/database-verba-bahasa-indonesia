@@ -9,6 +9,7 @@ Denistia](https://www.researchgate.net/profile/Karlina-Denistia)
 07 May 2023
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
+
 <!-- badges: start -->
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
@@ -27,11 +28,11 @@ License</a>.
 Repositori ini menyimpan kode pemrograman R yang melandasi
 *[VerbInd](https://gederajeg.github.io/database-verba-bahasa-indonesia/)*,
 sebuah pangkalan data digital verba bahasa Indonesia ([Rajeg & Denistia
-2023c](#ref-Rajeg_Bank_data_verba_2023); [Rajeg & Denistia
-2023b](#ref-Rajeg2023)). *VerbInd* merupakan luaran data terkait proyek
-penulisan bab buku
+2023a](#ref-rajeg2023a); [Rajeg & Denistia 2023b](#ref-rajeg2023);
+[Rajeg 2026](#ref-rajeg2026)). *VerbInd* merupakan luaran data terkait
+proyek penulisan bab buku
 ([PDF](https://ora.ox.ac.uk/objects/uuid:ad496412-7b2d-4b88-b9c1-8b20db52dbac))
-([Rajeg & Denistia 2023a](#ref-Rajeg2023a)) sebagai bagian dari
+([Rajeg & Denistia 2023a](#ref-rajeg2023a)) sebagai bagian dari
 penyusunan Tatabahasa Bahasa Indonesia Kontemporer berbasis korpus.
 Berikut cara mengutip *VerbInd* dalam format APA:
 
@@ -40,36 +41,42 @@ Berikut cara mengutip *VerbInd* dalam format APA:
 > <https://doi.org/10.17605/OSF.IO/VQGKX>
 > <https://gederajeg.github.io/database-verba-bahasa-indonesia/>
 
+> > Rajeg, G. P. W. (2026). Luaran Penelitian Non-Tradisional dalam
+> > Linguistik di Era Digital: Studi Kasus *VerbInd* Pangkalan Data
+> > Verba Bahasa Indonesia Berbasis Korpus. Humanis, 30(1), 62–80.
+> > <https://doi.org/10.24843/JH.2026.v30.i01.p05>
+
 Kunjungi [laman
 berikut](https://github.com/gederajeg/afiksasi-verba-bahasa-indonesia)
-untuk informasi lebih lanjut.
+untuk informasi terkait.
 
 ## Daftar Pustaka
 
 <div id="refs" class="references csl-bib-body hanging-indent"
-entry-spacing="0">
+data-entry-spacing="0">
 
-<div id="ref-Rajeg2023a" class="csl-entry">
+<div id="ref-rajeg2026" class="csl-entry">
 
-Rajeg, Gede Primahadi Wijaya & Karlina Denistia. 2023a.
-<span class="nocase">Afiksasi Verba dalam Bahasa Indonesia</span>.
-<https://doi.org/10.6084/m9.figshare.22336729>.
-
-</div>
-
-<div id="ref-Rajeg2023" class="csl-entry">
-
-Rajeg, Gede Primahadi Wijaya & Karlina Denistia. 2023b. Material
-pendukung untuk *afiksasi verba dalam bahasa indonesia*.
-<https://doi.org/10.6084/m9.figshare.21257211.v4>.
+Rajeg, Gede Primahadi Wijaya. 2026. Luaran penelitian non-tradisional
+dalam linguistik di era digital: Studi kasus *VerbInd* pangkalan data
+verba Bahasa Indonesia berbasis korpus. *Humanis* 30(1). 62–80.
+<https://doi.org/10.24843/JH.2026.v30.i01.p05>.
 
 </div>
 
-<div id="ref-Rajeg_Bank_data_verba_2023" class="csl-entry">
+<div id="ref-rajeg2023a" class="csl-entry">
 
-Rajeg, Gede Primahadi Wijaya & Karlina Denistia. 2023c. *VerbInd*:
-Pangkalan data verba bahasa indonesia.
-<https://github.com/gederajeg/database-verba-bahasa-indonesia>.
+Rajeg, Gede Primahadi Wijaya & Karlina Denistia. 2023a. Afiksasi verba
+dalam bahasa indonesia.
+<https://doi.org/10.6084/m9.figshare.22336729.v1>.
+
+</div>
+
+<div id="ref-rajeg2023" class="csl-entry">
+
+Rajeg, Gede Primahadi Wijaya & Karlina Denistia. 2023b. *Material
+pendukung untuk *Afiksasi Verba dalam Bahasa Indonesia**. Zenodo.
+<https://doi.org/10.5281/zenodo.7812619>.
 
 </div>
 
