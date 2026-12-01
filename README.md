@@ -41,10 +41,10 @@ Berikut cara mengutip *VerbInd* dalam format APA:
 > <https://doi.org/10.17605/OSF.IO/VQGKX>
 > <https://gederajeg.github.io/database-verba-bahasa-indonesia/>
 
-> > Rajeg, G. P. W. (2026). Luaran Penelitian Non-Tradisional dalam
-> > Linguistik di Era Digital: Studi Kasus *VerbInd* Pangkalan Data
-> > Verba Bahasa Indonesia Berbasis Korpus. Humanis, 30(1), 62–80.
-> > <https://doi.org/10.24843/JH.2026.v30.i01.p05>
+> Rajeg, G. P. W. (2026). Luaran Penelitian Non-Tradisional dalam
+> Linguistik di Era Digital: Studi Kasus *VerbInd* Pangkalan Data Verba
+> Bahasa Indonesia Berbasis Korpus. Humanis, 30(1), 62–80.
+> <https://doi.org/10.24843/JH.2026.v30.i01.p05>
 
 Kunjungi [laman
 berikut](https://github.com/gederajeg/afiksasi-verba-bahasa-indonesia)
